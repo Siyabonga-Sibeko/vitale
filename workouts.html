@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Workouts | Vitalé</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="navbar">
+  <a class="logo" href="index.html">Vitalé</a>
+  <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+  <nav class="nav">
+    <a href="index.html">Home</a>
+    <a href="workouts.html" class="active">Workouts</a>
+    <a href="videos.html">Videos</a>
+    <a href="nutrition.html">Nutrition</a>
+    <a href="planner.html">Planner</a>
+    <a href="community.html">Community</a>
+    <a href="contact.html">Contact</a>
+    <span id="userBadge" class="badge hidden"></span>
+    <button id="loginBtn" class="btn btn-primary small">Log in</button>
+    <button id="logoutBtn" class="btn btn-primary small">Log out</button>
+    <a id="homeBtn" class="btn btn-ghost small hidden" href="index.html">Home</a>
+  </nav>
+</header>
+
+<section class="hero hero-sub">
+  <div class="hero-inner">
+    <h1>Workouts</h1>
+    <p>Programs & an exercise library with precise form cues.</p>
+  </div>
+</section>
+
+<section class="container filters">
+  <input id="searchWorkouts" class="input" type="text" placeholder="Search exercises or programs…" />
+  <div class="chip-row">
+    <button class="chip active" data-filter="all">All</button>
+    <button class="chip" data-filter="beginner">Beginner</button>
+    <button class="chip" data-filter="intermediate">Intermediate</button>
+    <button class="chip" data-filter="advanced">Advanced</button>
+    <button class="chip" data-filter="strength">Strength</button>
+    <button class="chip" data-filter="hypertrophy">Hypertrophy</button>
+    <button class="chip" data-filter="mobility">Mobility</button>
+  </div>
+</section>
+
+<section class="container" id="programs">
+  <h2 class="section-title">Programs</h2>
+  <div class="cards" id="programCards">
+    <!-- Beginner Program Card -->
+    <div class="card program-card">
+      <h3>Beginner Program</h3>
+      <p class="muted">A simple full-body routine for new lifters. Focus on form and consistency.</p>
+      <ul class="workout-list">
+        <li>Goblet Squat <a href="videos.html#GobletSquat" target="_blank">Video</a></li>
+        <li>Incline Push-up <a href="videos.html#InclinePushup" target="_blank">Video</a></li>
+        <li>Bent-over Dumbbell Row <a href="videos.html#BentOverRow" target="_blank">Video</a></li>
+        <li>Plank <a href="videos.html#Plank" target="_blank">Video</a></li>
+        <li>Dumbbell Deadlift <a href="videos.html#Deadlift" target="_blank">Video</a></li>
+      </ul>
+    </div>
+    <!-- Intermediate Program Card -->
+    <div class="card program-card">
+      <h3>Intermediate Program</h3>
+      <p class="muted">Progressive overload and new movement patterns for continued growth.</p>
+      <ul class="workout-list">
+        <li>Dumbbell Lunges <a href="videos.html#DumbbellLunge" target="_blank">Video</a></li>
+        <li>Incline Dumbbell Bench Press <a href="videos.html#InclineBench" target="_blank">Video</a></li>
+        <li>Dumbbell Shoulder Press <a href="videos.html#ShoulderPress" target="_blank">Video</a></li>
+        <li>Side Plank <a href="videos.html#SidePlank" target="_blank">Video</a></li>
+        <li>Russian Twists <a href="videos.html#RussianTwist" target="_blank">Video</a></li>
+      </ul>
+    </div>
+    <!-- Advanced Program Card -->
+    <div class="card program-card">
+      <h3>Advanced Program</h3>
+      <p class="muted">Challenging routines for experienced lifters. Focus on intensity and technique.</p>
+      <ul class="workout-list">
+        <li>Dumbbell Row (Single-arm) <a href="videos.html#SingleArmRow" target="_blank">Video</a></li>
+        <li>Push-up (Knee or Full) <a href="videos.html#Pushup" target="_blank">Video</a></li>
+        <li>Plank <a href="videos.html#Plank" target="_blank">Video</a></li>
+        <li>Dumbbell Deadlift <a href="videos.html#Deadlift" target="_blank">Video</a></li>
+        <li>Russian Twists <a href="videos.html#RussianTwist" target="_blank">Video</a></li>
+      </ul>
+    </div>
+    <!-- Strength Program Card -->
+    <div class="card program-card">
+      <h3>Strength Program</h3>
+      <p class="muted">Build foundational strength with compound movements and progressive loading.</p>
+      <ul class="workout-list">
+        <li>Goblet Squat <a href="videos.html#GobletSquat" target="_blank">Video</a></li>
+        <li>Dumbbell Deadlift <a href="videos.html#Deadlift" target="_blank">Video</a></li>
+        <li>Dumbbell Row (Single-arm) <a href="videos.html#SingleArmRow" target="_blank">Video</a></li>
+        <li>Incline Dumbbell Bench Press <a href="videos.html#InclineBench" target="_blank">Video</a></li>
+        <li>Dumbbell Shoulder Press <a href="videos.html#ShoulderPress" target="_blank">Video</a></li>
+      </ul>
+    </div>
+    <!-- Hypertrophy Program Card -->
+    <div class="card program-card">
+      <h3>Hypertrophy Program</h3>
+      <p class="muted">Increase muscle size with higher volume and focused isolation work.</p>
+      <ul class="workout-list">
+        <li>Bent-over Dumbbell Row <a href="videos.html#BentOverRow" target="_blank">Video</a></li>
+        <li>Dumbbell Lunges <a href="videos.html#DumbbellLunge" target="_blank">Video</a></li>
+        <li>Incline Push-up <a href="videos.html#InclinePushup" target="_blank">Video</a></li>
+        <li>Dumbbell Shoulder Press <a href="videos.html#ShoulderPress" target="_blank">Video</a></li>
+        <li>Russian Twists <a href="videos.html#RussianTwist" target="_blank">Video</a></li>
+      </ul>
+    </div>
+    <!-- Mobility Program Card -->
+    <div class="card program-card">
+      <h3>Mobility Program</h3>
+      <p class="muted">Improve flexibility, joint health, and movement quality.</p>
+      <ul class="workout-list">
+        <li>Plank <a href="videos.html#Plank" target="_blank">Video</a></li>
+        <li>Side Plank <a href="videos.html#SidePlank" target="_blank">Video</a></li>
+        <li>Dumbbell Lunges <a href="videos.html#DumbbellLunge" target="_blank">Video</a></li>
+        <li>Russian Twists <a href="videos.html#RussianTwist" target="_blank">Video</a></li>
+        <li>Goblet Squat <a href="videos.html#GobletSquat" target="_blank">Video</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="container" id="library">
+  <h2 class="section-title">Exercise Library</h2>
+  <div class="cards" id="exerciseCards">
+    <!-- Exercise Library Cards -->
+    <div class="card exercise-card">
+      <h3>Goblet Squat</h3>
+      <p class="muted">Build lower body strength and learn proper squat form.</p>
+      <a href="videos.html#GobletSquat" target="_blank">Video</a>
+    </div>
+    <div class="card exercise-card">
+      <h3>Incline Push-up</h3>
+      <p class="muted">Chest, shoulder, and core activation for all levels.</p>
+      <a href="videos.html#InclinePushup" target="_blank">Video</a>
+    </div>
+    <div class="card exercise-card">
+      <h3>Bent-over Dumbbell Row</h3>
+      <p class="muted">Strengthen your back and improve posture.</p>
+      <a href="videos.html#BentOverRow" target="_blank">Video</a>
+    </div>
+    <div class="card exercise-card">
+      <h3>Plank</h3>
+      <p class="muted">Core stability and endurance.</p>
+      <a href="videos.html#Plank" target="_blank">Video</a>
+    </div>
+    <div class="card exercise-card">
+      <h3>Dumbbell Deadlift</h3>
+      <p class="muted">Safe lifting mechanics for lower body strength.</p>
+      <a href="videos.html#Deadlift" target="_blank">Video</a>
+    </div>
+    <div class="card exercise-card">
+      <h3>Push-up (Knee or Full)</h3>
+      <p class="muted">Progress from knee to full push-ups for upper body strength.</p>
+      <a href="videos.html#Pushup" target="_blank">Video</a>
+    </div>
+    <div class="card exercise-card">
+      <h3>Dumbbell Shoulder Press</h3>
+      <p class="muted">Overhead pressing for strong shoulders.</p>
+      <a href="videos.html#ShoulderPress" target="_blank">Video</a>
+    </div>
+    <div class="card exercise-card">
+      <h3>Side Plank</h3>
+      <p class="muted">Oblique activation and core stability.</p>
+      <a href="videos.html#SidePlank" target="_blank">Video</a>
+    </div>
+    <div class="card exercise-card">
+      <h3>Dumbbell Lunges</h3>
+      <p class="muted">Balance, knee safety, and muscle activation.</p>
+      <a href="videos.html#DumbbellLunge" target="_blank">Video</a>
+    </div>
+    <div class="card exercise-card">
+      <h3>Incline Dumbbell Bench Press</h3>
+      <p class="muted">Chest, triceps, and shoulder engagement.</p>
+      <a href="videos.html#InclineBench" target="_blank">Video</a>
+    </div>
+    <div class="card exercise-card">
+      <h3>Dumbbell Row (Single-arm)</h3>
+      <p class="muted">Unilateral strength and posture correction.</p>
+      <a href="videos.html#SingleArmRow" target="_blank">Video</a>
+    </div>
+    <div class="card exercise-card">
+      <h3>Russian Twists</h3>
+      <p class="muted">Core rotation and control for safe twists.</p>
+      <a href="videos.html#RussianTwist" target="_blank">Video</a>
+    </div>
+  </div>
+</section>
+
+<div id="exerciseModal" class="modal">
+  <div class="modal-content">
+    <button class="modal-close" data-close="exerciseModal" aria-label="Close">×</button>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <p>© <span id="year"></span> Vitalé — Train smarter.</p>
+</footer>
+
+<!-- Firebase SDKs -->
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

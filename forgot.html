@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Forgot Password | Vitalé</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<header class="navbar">
+  <a class="logo" href="index.html">Vitalé</a>
+  <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+  <nav class="nav">
+    <a href="index.html">Home</a>
+    <a href="workouts.html">Workouts</a>
+    <a href="videos.html">Videos</a>
+    <a href="nutrition.html">Nutrition</a>
+    <a href="planner.html">Planner</a>
+    <a href="community.html">Community</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+<section class="container">
+  <div class="card">
+    <h2>Forgot Password</h2>
+    <form id="forgotForm" class="stack">
+      <input class="input" type="email" name="email" placeholder="Enter your email" required>
+      <button class="btn btn-primary" type="submit">Send Reset Link</button>
+      <p id="forgotMsg" class="muted"></p>
+    </form>
+    <a href="login.html">Back to Login</a>
+  </div>
+</section>
+<footer class="site-footer">
+  <p>© <span id="year"></span> Vitalé — Reset your password.</p>
+</footer>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

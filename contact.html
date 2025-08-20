@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Contact | Vitalé</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="navbar">
+  <a class="logo" href="index.html">Vitalé</a>
+  <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+  <nav class="nav">
+    <a href="index.html">Home</a>
+    <a href="workouts.html">Workouts</a>
+    <a href="videos.html">Videos</a>
+    <a href="nutrition.html">Nutrition</a>
+    <a href="planner.html">Planner</a>
+    <a href="community.html">Community</a>
+    <a href="contact.html" class="active">Contact</a>
+  </nav>
+  <a id="homeBtn" class="btn btn-ghost small hidden" href="index.html">Home</a>
+</header>
+
+<section class="hero hero-sub">
+  <div class="hero-inner">
+    <h1>Contact</h1>
+    <p>Say hi. We read every message.</p>
+  </div>
+</section>
+
+<section class="container">
+  <div class="card">
+    <h2>Get in Touch</h2>
+    <p>Have questions, feedback, or just want to connect? Fill out the form below.</p>
+  </div>
+  <div class="card">
+    <h3>Follow Us</h3>
+    <p>Stay updated with our latest news and tips on social media.</p>
+    <ul class="social-links">
+      <li><a href="https://www.instagram.com/vitale" target="_blank" rel="noopener">Instagram</a></li>
+      <li><a href="https://www.facebook.com/vitale" target="_blank" rel="noopener">Facebook</a></li>
+      <li><a href="https://www.twitter.com/vitale" target="_blank" rel="noopener">Twitter</a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="container two-col">
+  <form id="contactForm" class="card stack">
+    <label>Full Name<input class="input" type="text" name="name" required></label>
+    <label>Email<input class="input" type="email" name="email" required></label>
+    <label>Message<textarea class="textarea" name="message" rows="6" required></textarea></label>
+    <button class="btn btn-primary" type="submit">Send</button>
+    <p id="contactMsg" class="muted"></p>
+  </form>
+
+  <div class="card">
+    <h3>Need Help?</h3>
+    <p>Check the Workouts & Videos pages for detailed guidance, or reach out on socials.</p>
+    <p><strong>Email:</strong> siyabongasibeko33@gmail.com </p>
+  </div>
+</section>
+
+<section class="container">
+  <div class="card">
+    <h2>Frequently Asked Questions</h2>
+    <ul class="faq-list">
+      <li><strong>How do I reset my password?</strong> Click "Forgot password?" on the login page.</li>
+      <li><strong>Where can I find workout plans?</strong> Check the Workouts section for detailed plans.</li>
+      <li><strong>Can I join the community?</strong> Yes! Visit the Community page to connect with others.</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h3>Feedback</h3>
+    <p>We value your input! Let us know how we can improve.</p>
+    <form id="feedbackForm" class="stack">
+      <label>Feedback<textarea class="textarea" name="feedback" rows="4" required></textarea></label>
+      <button class="btn btn-primary" type="submit">Submit Feedback</button>
+      <p id="feedbackMsg" class="muted"></p>
+    </form>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <p>© <span id="year"></span> Vitalé — We’re here for you.</p>
+</footer>
+
+<!-- Remove all inline scripts except Firebase SDKs and script.js -->
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Dashboard | Vitalé</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<header class="navbar">
+  <a class="logo" href="index.html">Vitalé</a>
+  <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+  <nav class="nav">
+    <a href="dashboard.html" class="active">Dashboard</a>
+    <a href="workouts.html">Workouts</a>
+    <a href="videos.html">Videos</a>
+    <a href="nutrition.html">Nutrition</a>
+    <a href="planner.html">Planner</a>
+    <a href="community.html">Community</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <div class="auth-buttons">
+    <button id="logoutBtn" class="btn btn-primary small">Log out</button>
+    <a id="homeBtn" class="btn btn-ghost small" href="index.html">Home</a>
+    <span id="userBadge" class="hidden"></span>
+  </div>
+</header>
+<section class="hero">
+  <div class="hero-inner">
+    <h1>Welcome to Your Dashboard</h1>
+    <p>All your Vitalé features in one place.</p>
+  </div>
+</section>
+<section class="container">
+  <!-- Add home page content here, e.g. featured workouts, tips, etc. -->
+  <div class="card">
+    <h2>Your Progress</h2>
+    <p>Track your workouts, nutrition, and more.</p>
+    <ul>
+      <li>Workouts Completed: <span id="workoutsCount">0</span></li>
+      <li>Nutrition Goals Met: <span id="nutritionCount">0</span></li>
+      <li>Community Posts: <span id="postsCount">0</span></li>
+    </ul>
+  </div>
+  <div class="card">
+    <h2>Quick Links</h2>
+    <ul>
+      <li><a href="workouts.html">View Workouts</a></li>
+      <li><a href="videos.html">Watch Videos</a></li>
+      <li><a href="nutrition.html">Nutrition Tips</a></li>
+      <li><a href="planner.html">Weekly Planner</a></li>
+      <li><a href="community.html">Join the Community</a></li>
+    </ul>
+  </div>
+  <div class="card">
+    <h2>Latest Updates</h2>
+    <p>Stay tuned for new features and content!</p>
+    <ul id="updatesList">
+      <!-- JS can inject updates here -->
+      <li>New workout plans coming next week!</li>
+      <li>Check out our latest nutrition guide.</li>
+      <li>Join our community challenge starting soon.</li>
+    </ul>
+  </div>
+</section>
+  <div id="dashboardContent">
+    <!-- JS can inject personalized content here -->
+    <h2>Personalized Content</h2>
+    <p>Here you can find recommendations based on your activity.</p>
+    <ul id="personalizedContent">
+      <!-- Example content -->
+      <li>Recommended Workout: Full-Body A</li>
+      <li>Nutrition Tip: Focus on protein intake</li>
+      <li>Community Post: Share your progress!</li>
+    </ul>
+    <p id="personalizedMsg" class="muted"></p>
+    <button class="btn btn-primary" id="refreshContent">Refresh Content</button>
+  </div>
+</section>
+<footer class="site-footer">
+  <p>© <span id="year"></span> Vitalé — Stronger together.</p>
+</footer>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

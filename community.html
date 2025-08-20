@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Community | Vitalé</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<header class="navbar">
+  <a class="logo" href="index.html">Vitalé</a>
+  <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+  <nav class="nav">
+    <a href="index.html">Home</a>
+    <a href="workouts.html">Workouts</a>
+    <a href="videos.html">Videos</a>
+    <a href="nutrition.html">Nutrition</a>
+    <a href="planner.html">Planner</a>
+    <a href="community.html" class="active">Community</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <div class="auth-buttons">
+    <button id="loginBtn" class="btn btn-primary small">Login</button>
+    <button id="logoutBtn" class="btn btn-primary small">Logout</button>
+    <a id="homeBtn" class="btn btn-ghost small hidden" href="index.html">Home</a>
+    <span id="userBadge" class="hidden"></span>
+  </div>
+</header>
+<section class="hero hero-sub">
+  <div class="hero-inner">
+    <h1>Community</h1>
+    <p>Wins, tips & accountability — together.</p>
+  </div>
+</section>
+<section class="container two-col">
+  <div>
+    <h2>Share Your Wins</h2>
+    <form id="postForm" class="card stack">
+      <label>Post Title<input class="input" type="text" name="title" required></label>
+      <label>Content<textarea class="textarea" name="content" rows="4" required></textarea></label>
+      <button class="btn btn-primary" type="submit">Post</button>
+      <p id="postMsg" class="muted"></p>
+    </form>
+  </div>
+  <div class="card">
+    <h3>Community Guidelines</h3>
+    <p>Be kind, supportive, and constructive. No spam or negativity.</p>
+  </div>
+</section>
+<section class="container">
+  <div class="card">
+    <h2>Latest Posts</h2>
+    <ul class="feed" id="communityFeed"><!-- JS injects posts here --></ul>
+  </div>
+  <div class="card">
+    <h3>Join Our Newsletter</h3>
+    <p>Weekly tips & a Monday motivation kick.</p>
+    <form id="newsletterForm" class="stack">
+      <input class="input" type="email" name="email" placeholder="email" required />
+      <button class="btn btn-primary" type="submit">Subscribe</button>
+      <p id="newsletterMsg" class="muted"></p>
+    </form>
+  </div>
+</section>
+<section class="container two-col">
+  <div>
+    <h2>Recent Wins</h2>
+    <ul class="feed" id="feed"><!-- JS injects posts --></ul>
+  </div>
+  <div class="card">
+    <h3>Join the Newsletter</h3>
+    <p>Weekly tips & a Monday motivation kick.</p>
+    <form id="newsletterForm" class="stack">
+      <input class="input" type="email" name="email" placeholder="you@example.com" required />
+      <button class="btn btn-primary" type="submit">Subscribe</button>
+      <p id="newsletterMsg" class="muted"></p>
+    </form>
+  </div>
+</section>
+<footer class="site-footer">
+  <p>© <span id="year"></span> Vitalé — Stronger together.</p>
+</footer>
+<!-- Remove all inline scripts except Firebase SDKs and script.js -->
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

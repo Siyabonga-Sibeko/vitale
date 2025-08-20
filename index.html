@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="theme-color" content="#4caf50">
+  <meta name="msapplication-navbutton-color" content="#4caf50">
+  <meta name="apple-mobile-web-app-status-bar-style" content="#4caf50">
+  <meta name="color-scheme" content="light dark">
+  <title>Vitalé — Smart Fitness for Everyone</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+</head>
+<body>
+
+<header class="navbar">
+  <a class="logo" href="index.html">Vitalé</a>
+  <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+  <nav class="nav">
+    <a href="index.html" class="active">Home</a>
+    <a href="workouts.html">Workouts</a>
+    <a href="videos.html">Videos</a>
+    <a href="nutrition.html">Nutrition</a>
+    <a href="planner.html">Planner</a>
+    <a href="community.html">Community</a>
+    <a href="contact.html">Contact</a>
+    <span id="userBadge" class="badge hidden"></span>
+    <button id="loginBtn" class="btn btn-primary small">Log in</button>
+    <button id="logoutBtn" class="btn btn-primary small">Log out</button>
+  </nav>
+</header>
+
+<section class="hero hero-home">
+  <div class="hero-inner">
+    <h1>Transform Your Body. <span>Transform Your Life.</span></h1>
+    <p>Smart workouts, pro video guidance, and a planner that actually sticks.</p>
+    <div class="hero-cta">
+      <a class="btn btn-primary" href="workouts.html">Start Training</a>
+      <a class="btn btn-primary" href="videos.html">Watch Tutorials</a>
+    </div>
+  </div>
+</section>
+
+<section class="container">
+  <div class="card">
+    <h2>Why Choose Vitalé?</h2>
+    <p>We combine expert knowledge with real-world experience to help you achieve your fitness goals.</p>
+  </div>
+  <div class="card">
+    <h3>🏆 Proven Results</h3>
+    <p>Thousands of users have transformed their lives with our programs.</p>
+  </div>
+  <div class="card">
+    <h3>📱 Anytime, Anywhere</h3>
+    <p>Access workouts and nutrition tips on any device, at your convenience.</p>
+  </div>
+  <div class="card">
+    <h3>🤝 Community Support</h3>
+    <p>Join a vibrant community of fitness enthusiasts for motivation and accountability.</p>
+  </div>
+</section>
+
+<section class="container">
+  <h2>Get Started Today</h2>
+  <p>Whether you're a beginner or a seasoned athlete, we have something for you.</p>
+  <div class="grid-cta">
+    <a class="btn btn-primary" href="workouts.html">Explore Workouts</a>
+    <a class="btn btn-primary" href="videos.html">Watch Videos</a>
+    <a class="btn btn-primary" href="nutrition.html">View Nutrition Tips</a>
+  </div>
+</section>
+
+<section class="features container">
+  <div class="feature-card"><h3>🏋 Guided Programs</h3><p>Clear sets, reps, tempo & rest — tailored by level.</p></div>
+  <div class="feature-card"><h3>🎥 Video Form Cues</h3><p>HD demos with slow-mo and checkpoints to learn fast.</p></div>
+  <div class="feature-card"><h3>📅 Live Planner</h3><p>Syncs to your account across devices.</p></div>
+  <div class="feature-card"><h3>🍎 Smart Nutrition</h3><p>Balanced meal ideas & macro tips for real results.</p></div>
+  <div class="feature-card"><h3>🤝 Community</h3><p>Share wins, tips & get support from real people.</p></div>
+  <div class="feature-card"><h3>📱 Mobile Friendly</h3><p>Access everything on your phone, tablet or desktop.</p></div>
+</section>
+
+<section class="grid-cta container">
+  <div class="card big">
+    <h3>Beginner Full-Body (4 weeks)</h3>
+    <p>Three days/week, 45–60 min sessions, low impact. Perfect start.</p>
+    <a class="btn btn-primary" href="workouts.html#beginner">View Program</a>
+  </div>
+  <div class="card">
+    <h3>Mobility Reset</h3>
+    <p>10-minute daily routine to unlock hips and t-spine.</p>
+    <a class="btn btn-ghost" href="videos.html#mobility">Watch Now</a>
+  </div>
+  <div class="card">
+    <h3>Lean Meal Pack</h3>
+    <p>High-protein, budget-friendly meals with simple prep.</p>
+    <a class="btn btn-ghost" href="nutrition.html#lean">See Meals</a>
+  </div>
+</section>
+
+<section class="container">
+  <h2>Join Our Community</h2>
+  <p>Connect with others, share your journey, and get inspired.</p>
+  <a class="btn btn-primary" href="community.html">Join Now</a>
+</section>
+
+<section class="container">
+  <h2>Stay Updated</h2>
+  <p>Subscribe to our newsletter for weekly tips, motivation, and exclusive content.</p>
+  <form id="newsletterForm" class="stack">
+    <input class="input" type="email" name="email" placeholder="Enter your email" required />
+    <button class="btn btn-primary" type="submit">Subscribe</button>
+    <p id="newsletterMsg" class="muted"></p>
+  </form>
+</section>
+
+<section class="container">
+  <h2>Join Our Newsletter</h2>
+  <p>Weekly tips, motivation, and exclusive content straight to your inbox.</p>
+  <form id="newsletterForm" class="stack">
+    <input class="input" type="email" name="email" placeholder="Enter your email" required />
+    <button class="btn btn-primary" type="submit">Subscribe</button>
+    <p id="newsletterMsg" class="muted"></p>
+  </form>
+</section>
+
+<section class="container">
+  <h2>Follow Us</h2>
+  <p>Stay connected for daily tips, motivation, and community highlights.</p>
+  <ul class="social-links">
+    <li><a href="https://www.instagram.com/vitale" target="_blank" rel="noopener">Instagram</a></li>
+    <li><a href="https://www.facebook.com/vitale" target="_blank" rel="noopener">Facebook</a></li>
+    <li><a href="https://www.twitter.com/vitale" target="_blank" rel="noopener">Twitter</a></li>
+  </ul>
+</section>
+
+<section class="container">
+  <h2>Join Our Community</h2>
+  <p>Connect with others, share your journey, and get inspired.</p>
+  <a class="btn btn-primary" href="community.html">Join Now</a>
+</section>
+
+<footer class="site-footer">
+  <p>© <span id="year"></span> Vitalé — Built for real people.</p>
+</footer>
+
+<!-- Firebase SDKs (Compat for CDN) -->
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+
+<!-- Auth Modal (included on all pages) -->
+<div id="authModal" class="modal">
+  <div class="modal-content auth">
+    <button class="modal-close" data-close="authModal" aria-label="Close">×</button>
+    <h3>Welcome to Vitalé</h3>
+    <p class="muted">Create an account or sign in to sync your planner & community posts.</p>
+    <form id="authEmailForm" class="stack">
+      <input class="input" type="email" name="email" placeholder="Email" required>
+      <input class="input" type="password" name="password" placeholder="Password (min 6)" required minlength="6">
+      <div class="row">
+        <button class="btn btn-primary" type="submit">Continue</button>
+        <button class="btn btn-ghost" type="button" id="toggleAuthMode">Use Sign-in / Sign-up</button>
+      </div>
+      <p id="authMsg" class="muted"></p>
+    </form>
+    <hr class="divider">
+    <button id="googleBtn" class="btn btn-ghost">Continue with Google</button>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

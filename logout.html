@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Logout | Vitalé</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <!-- Remove all inline scripts except Firebase SDKs and script.js -->
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+  <script src="script.js"></script>
+</head>
+<body>
+<header class="navbar">
+  <a class="logo" href="index.html">Vitalé</a>
+  <nav class="nav">
+    <a href="index.html">Home</a>
+    <a href="community.html">Community</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <a id="homeBtn" class="btn btn-ghost small hidden" href="index.html">Home</a>
+</header>
+<section class="container">
+  <div class="card auth-card">
+    <h2>Logout</h2>
+    <p>You have been logged out.</p>
+    <a href="login.html" class="btn btn-primary">Login Again</a>
+  </div>
+</section>
+<footer class="site-footer">
+  <p>© <span id="year"></span> Vitalé — Stronger together.</p>
+</footer>
+</body>
+</html>

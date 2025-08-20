@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Planner | Vitalé</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="navbar">
+  <a class="logo" href="index.html">Vitalé</a>
+  <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+  <nav class="nav">
+    <a href="index.html">Home</a>
+    <a href="workouts.html">Workouts</a>
+    <a href="videos.html">Videos</a>
+    <a href="nutrition.html">Nutrition</a>
+    <a href="planner.html" class="active">Planner</a>
+    <a href="community.html">Community</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <a id="homeBtn" class="btn btn-ghost small hidden" href="index.html">Home</a>
+</header>
+
+<section class="hero hero-sub">
+  <div class="hero-inner">
+    <h1>Weekly Planner</h1>
+    <p>Type your sessions. We’ll remember them for next time.</p>
+  </div>
+</section>
+
+<section class="container planner">
+  <form id="plannerForm" class="planner-grid">
+    <div class="planner-row"><label>Monday</label><input name="Mon" placeholder="e.g., Full-Body A"/></div>
+    <div class="planner-row"><label>Tuesday</label><input name="Tue" placeholder="e.g., Cardio 30 min"/></div>
+    <div class="planner-row"><label>Wednesday</label><input name="Wed" placeholder="e.g., Mobility Reset"/></div>
+    <div class="planner-row"><label>Thursday</label><input name="Thu" placeholder="e.g., Upper Body"/></div>
+    <div class="planner-row"><label>Friday</label><input name="Fri" placeholder="e.g., Lower Body"/></div>
+    <div class="planner-row"><label>Saturday</label><input name="Sat" placeholder="e.g., Hike"/></div>
+    <div class="planner-row"><label>Sunday</label><input name="Sun" placeholder="e.g., Rest & Stretch"/></div>
+    <div class="planner-actions">
+      <button class="btn btn-primary" type="submit">Save Plan</button>
+      <button class="btn btn-primary" type="button" id="clearPlan">Clear</button>
+    </div>
+  </form>
+  <p id="plannerMsg" class="muted"></p>
+</section>
+<section class="container">
+  <div class="card">
+    <h2>Weekly Overview</h2>
+    <p>Review your planned sessions for the week.</p>
+    <ul id="weeklyPlanList">
+      <!-- JS will inject saved plans here -->
+    </ul>
+  </div>
+  <div class="card">
+    <h3>Tips for Success</h3>
+    <p>Consistency is key! Stick to your plan and adjust as needed.</p>
+    <ul>
+      <li>Set reminders for your sessions</li>
+      <li>Mix up your workouts to stay engaged</li>
+      <li>Listen to your body and rest when needed</li>
+    </ul>
+  </div>
+</section>
+<section class="container">
+  <div class="card">
+    <h2>Need Help?</h2>
+    <p>If you have questions about planning your workouts or need assistance, feel free to reach out through our <a href="contact.html">Contact</a> page.</p>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <p>© <span id="year"></span> Vitalé — Plan it. Do it.</p>
+</footer>
+
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
